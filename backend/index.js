@@ -263,7 +263,7 @@ app.post("/newOrder", async (req, res) => {
 
 app.use("/", authRoute);
 
-app.listen(3002, () => {
+app.listen(PORT, () => {
   console.log("App Started");
   mongoose.connect(uri);
   console.log("DB connected");
