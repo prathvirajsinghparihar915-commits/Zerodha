@@ -32,7 +32,7 @@ const Signup = () => {
     e.preventDefault();
     try {
       const { data } = await axios.post(
-        "https://zerodha-dashboard-ppit.onrender.com",
+        "https://zerodha-ijbu.onrender.com",
         {
           ...inputValue,
         },
@@ -42,7 +42,7 @@ const Signup = () => {
       if (success) {
         handleSuccess(message);
         setTimeout(() => {
-          window.location.href = "https://zerodha-dashboard-ppit.onrender.com";
+          window.location.href = " https://zerodha-dashboard-ppit.onrender.com";
         }, 1000);
       } else {
         handleError(message);
